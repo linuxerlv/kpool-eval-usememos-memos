@@ -1,0 +1,30 @@
+{
+  "upstream_repository": "usememos/memos",
+  "fork_repository": "linuxerlv/kpool-eval-usememos-memos",
+  "started_at": "2026-12-03T13:03:41.012633+00:00",
+  "cutoff": "2026-11-03T13:03:41.012633+00:00",
+  "consistency": "paginated_live_with_overlap",
+  "complete": true,
+  "streams": {
+    "open_activity": {
+      "complete": true,
+      "count": 83
+    },
+    "recent_closed_activity": {
+      "complete": true,
+      "count": 136
+    },
+    "recent_commits": {
+      "complete": true,
+      "count": 117
+    }
+  },
+  "errors": [],
+  "last_successful_cursor": null,
+  "default_branch": "main",
+  "upstream_head": "a05e7cc30210d53e2f3ad483ab74736ddc601ee8",
+  "issues": 88,
+  "pull_requests": 131,
+  "cursor": "2026-12-03T13:03:41.012633+00:00",
+  "finished_at": "2026-12-03T13:03:59.449634+00:00"
+}
